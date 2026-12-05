@@ -17,12 +17,18 @@
 Последняя версия использует PostgreSQL в качестве базы данных. Создание схемы описано ниже.  
 
 ```sql
-CREATE DATABASE demoscene;
+sudo -u postgres psql
+
+CREATE USER demoscene_user WITH PASSWORD '*****';
+CREATE DATABASE demoscene OWNER demoscene_user;
+
 \c demoscene
 
+SET ROLE demoscene_user;
 CREATE TABLE comments (
   id SERIAL PRIMARY KEY,
   comment TEXT NOT NULL,
   birthtime TIMESTAMP(0) NOT NULL DEFAULT NOW()
 );
+RESET ROLE;
 ```
