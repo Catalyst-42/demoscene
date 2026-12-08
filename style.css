@@ -1,6 +1,6 @@
 body {
   font-family: 'PT Mono', Courier, monospace;
-  display: block;    
+  display: block;
   font-weight: 500;
 }
 
@@ -100,7 +100,7 @@ body.standart textarea:focus {
 /* Black theme */
 a.black {
   background-color: black;
-  color: white;
+  color: whitesmoke;
   border-radius: 1px;
   border-color: black;
 }
@@ -111,22 +111,22 @@ body.black a.black {
 
 body.black {
   background: black;
-  color: white;
+  color: whitesmoke;
 }
 
 body.black .bg {
   background: black;
-  color: #f00;
+  color: orange;
 }
 
 body.black textarea {
   background-color: black;
-  border: 1px solid #f00;
-  color: white;
+  border: 1px solid orange;
+  color: whitesmoke;
 }
 
 body.black textarea:focus {
-  outline: 1px solid #f00;
+  outline: 1px solid orange;
 }
 
 body.black input,
@@ -136,7 +136,7 @@ body.black button {
   text-align: center;
   text-decoration: none;
   outline: none;
-  color: white;
+  color: whitesmoke;
   background-color: black;
-  border: 1px solid #f00;
+  border: 1px solid orange;
 }
